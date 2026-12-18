@@ -37,6 +37,7 @@ To run attacks on CIFAR-10 it is necessary to download the resnet50_192_cifar.pt
 
 To run attacks on INRIA and Pascal VOC it is necessary to follow the instructions on https://github.com/Zhang-Jack/adversarial_yolo2 to download the yolo.weights file into the weights folder.
 
+
 ## EXAMPLE COMMANDS
 Run Saliuitl on effective rectangular single-patch attacks on INRIA using default settings (the "unsuccesful attacks" in the output refer to the recovery rate):
 ```
